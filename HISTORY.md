@@ -2,6 +2,11 @@
 
 The whole history of this project, newest first, written for someone who has never seen the code. It began on 20.0209 as a small piece of math code for arrows in space (vectors), split off from the 2d-vectors project and shared by other projects. Every entry is one step on the main version: a pull request, or a day's changes on one topic.
 
+## December 2026
+
+**3d-vectors #20: Bump cross-spawn from 7.0.6 to 7.1.2** · [PR #20](https://github.com/travis-horton/3d-vectors/pull/20) · merged 26.1205.1214 · v1.0.9
+- Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.6 to 7.1.2".
+
 ## October 2026
 
 **3d-vectors #19: the change log keeper, refreshed (current checkout step)** · [PR #19](https://github.com/travis-horton/3d-vectors/pull/19) · merged 26.1017.1357 · v1.0.8
